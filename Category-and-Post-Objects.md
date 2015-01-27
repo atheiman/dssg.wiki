@@ -1,4 +1,4 @@
-`Post` and `Category` are [Django Models](https://docs.djangoproject.com/en/1.7/topics/db/models/). When a site source directory is parsed, `Category` objects are created for each category directory. `Post` objects are created from the post markdown source files found in each category's `posts/` directory. This should not matter to the user very much, except that templates are rendered with `Category` and `Post` objects, each of which have various attributes.
+`Category` and `Post` are [Django Models](https://docs.djangoproject.com/en/1.7/topics/db/models/). When a site source directory is parsed, `Category` objects are created for each category directory. `Post` objects are created from the post markdown source files found in each category's `posts/` directory. This should not matter to the user very much, except that templates are rendered with `Category` and `Post` objects, each of which have various attributes. Each of these attributes can be rendered in a template
 
 
 ## `Category` Attributes
@@ -38,6 +38,12 @@ Python date object generated from the post markdown source metadata `date` attri
 
 #### `published`
 Boolean value that determines whether or not a post should be rendered and dropped into the output directory. If this is not set in the post markdown source metadata, then it is set to the configuration variable `PUBLISHED_DEFAULT`.
+
+#### `html`
+HTML generated from post markdown source file. Remember to render with the [safe](https://docs.djangoproject.com/en/1.7/ref/templates/builtins/#safe) template tag: `{{ p.html|safe }}`.
+
+#### `preview`
+Long description or preview of the post. If this is not set in the post markdown source metadata, then it is set to the empty string, `''`.
 
 #### `url`
 String generated from combining:
