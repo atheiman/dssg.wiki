@@ -2,6 +2,7 @@ An example blog source directory with two categories would look like so:
 
 ```
 example-blog/
+             private-info.txt
              config.py
              templates/
                        pages/
@@ -28,6 +29,8 @@ example-blog/
 Some notes:
 
 - In this example, each category has one `index.html` category page. Remember that category pages are optional.
+
+- Any file not contained inside `templates/` or `categories/` is not parsed. So `private-info.txt` will not be copied to the output directory.
 
 - `config.py` is used to set configuration options for the static site.
 
