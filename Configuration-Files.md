@@ -1,15 +1,7 @@
-`dssg my-source-dir --config=config.py` will generate a static site from `my-source-dir/` with various configuration options set in `config.py`. To override a setting, just assign the variable in your config file. The config file must follow proper python syntax. Below is each possible config variable to be set in a config file, its default, and a brief explanation.  
-Overriding a configuration is not complex. For example, if you wanted to override `CATEGORIES_DIR` to `cats` so that you could place your categories in `cats/`, create a file named `config.py` with the following contents:
+Your project source directory should contain a configuration file, `config.py` at the top level alongside `categories/` and `templates/`. Configuration files are used to override any configuration option. Just assign the variable to your desired value in `config.py`. The config file must follow proper python syntax. Below is each possible config variable to be set in a config file, its default, and a brief explanation.
 
-```python
-CATEGORIES_DIR = 'cats'
-```
-
-And generate your static site with the command:
-
-```shell
-dssg my-source-dir --config=config.py
-```
+> **Note**  
+> In the future it may be possible to name your configuration file something other than `config.py` and specify it with the command `dssg my-source-dir --config-file=custom-config.py`. But for now, just name it `config.py`.
 
 
 #### `URL_PREFIX`
@@ -60,3 +52,8 @@ Name of directory containing templates to be rendered as pages in the root of th
 #### `AUTHOR_DEFAULT`
 Default: `''`  
 String to be used as post objects' `author` attribute if not specified in a post markdown source file's metadata.
+
+
+#### `DATE_FORMAT`
+Default: `'%b %d %Y'`  
+String used to convert post markdown source metadata `date` values into python date objects. This default handles date strings similar to `Jun 26 2015`. To override, review [Python's `datetime` `strftime()` and `strptime()` guide](https://docs.python.org/2/library/datetime.html#strftime-and-strptime-behavior).
