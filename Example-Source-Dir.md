@@ -25,6 +25,9 @@ example-site/
                                posts/
                                      django-intro.md
                                      bootstrap-intro.md
+             static/
+                    style.css
+                    script.js
 ```
 
 Some notes:
@@ -42,3 +45,5 @@ Some notes:
 - `post.html` and `post.json` are used for rendering posts in the technology category. The Nvidia Shield post would be available at `technology/nvidia-shield.html` and `technology/nvidia-shield.json`.
 
 - It is also possible to create a category directory without a `posts/` directory if you only wanted to create category pages in a category. In this case, there would be no reason to include a `post.html` for rendering posts.
+
+- `static/` is copied as is to the output directory. Static css and javascript should be placed here.
