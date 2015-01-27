@@ -1,10 +1,9 @@
 Your project source directory should contain a configuration file, `config.py` at the top level alongside `categories/` and `templates/`. Configuration files are used to override any configuration option. Just assign the variable to your desired value in `config.py`. The config file must follow proper python syntax. Below is each possible config variable to be set in a config file, its default, and a brief explanation.
 
+In the future it may be possible to assign other variables here which would become available in all templates.
+
 > **Note**  
 > In the future it may be possible to name your configuration file something other than `config.py` and specify it with the command `dssg my-source-dir --config-file=custom-config.py`. But for now, just name it `config.py`.
-
-> **Note**
-> In the future it may be possible to assign other variables here which would become available in all templates.
 
 
 #### `URL_PREFIX`
