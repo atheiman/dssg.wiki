@@ -1,5 +1,3 @@
-# Category Configuration Files
-
 Category configurations files should exist in each category directory alongside the `posts/` directory and any category pages. A category configuration file is a JSON file with keys and values. To configure an option, just assign its key a value. For example, to configure the category contained in the `technology/` directory, you would create `technology/category-config.json` with the following content:
 
 ```JSON
