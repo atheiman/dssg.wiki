@@ -1,5 +1,3 @@
-# Post Markdown Source Files
-
 Each post source markdown file contained in a `posts/` directory should contain metadata at the top of the file. Parsing this metadata is handled by [Python Markdown's Meta-Data extension](https://pythonhosted.org/Markdown/extensions/meta_data.html). Setting metadata attributes is easy, simply assign each attribute a value with a colon. No need to worry about quoting strings or whether or not to capitalize attributes.
 
 The content of the post should immediately follow the metadata attributes.
