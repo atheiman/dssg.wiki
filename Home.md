@@ -1,1 +1,1 @@
-Welcome to the dssg wiki!
+Welcome to the dssg wiki! Read about a topic on the right :point_right::point_right::point_right:
