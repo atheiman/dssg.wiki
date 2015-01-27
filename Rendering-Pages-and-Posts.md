@@ -9,4 +9,4 @@ Each template is rendered with a context and dropped into the output directory. 
 
 Category pages are also rendered with the variable `c` which represents the `Category` object. Posts are also rendered with the variable `c` representing the `Category` object, and `p` representing the `Post` object.
 
-Additional context variables can be used in rendering with the `GLOBAL_CONTEXT_VARS` configuration variable.
+Additional context variables can be used in rendering with the `GLOBAL_CONTEXT` configuration variable.
