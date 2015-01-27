@@ -10,7 +10,7 @@ Category configurations files should exist in each category directory alongside 
 }
 ```
 
-Below are all the keys that can be set in a category configuration JSONG file. Each of these keys is available when rendering a `Category` object in a template. In the future, support may be added for adding as many keys as you want, with each key value paired being saved as an attribute in the db.
+Below are all the keys that can be set in a category configuration JSON file. Each of these keys is available when rendering a `Category` object in a template. In the future, support may be added for adding as many keys as you want, with each key value paired being saved as an attribute in the db.
 
 
 
