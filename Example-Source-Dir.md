@@ -1,7 +1,7 @@
-An example blog source directory with two categories would look like so:
+An example site source directory with two categories would look like so:
 
 ```
-example-blog/
+example-site/
              private-info.txt
              config.py
              templates/
