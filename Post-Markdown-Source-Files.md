@@ -15,13 +15,10 @@ preview: There are many reasons to support the argument that the Pro Bowl is the
 
 The Pro Bowl. A disgusting display of capitalistic greed put on by NFL executives. Lorem ipsum dolor sit amet,
 ea cum periculis elaboraret, et duo suas omnium appareat, id vis aliquam dissentias persequeris. Viris laoreet
-menandri id qui. Qui saperet fabellas argumentum ut.
-
-Vis vulputate definiebas ne, vix ne dictas qualisque adipiscing. Et maiorum mnesarchum intellegam mea. Cum
-tamquam sententiae ne. Falli temporibus eum id, vocent efficiendi philosophia eu eos. 
+menandri id qui. Qui saperet fabellas argumentum ut...
 ```
 
-Below are all the attributes that can be set in a post's markdown metadata. Each of these attributes is available when rendering a `Post` object in a template. In the future, support may be added for adding as many attributes as you want, with each key value pair being available in a post template.
+Below are all the attributes that can be set in a post's markdown metadata. Each of these attributes is available when rendering a `Post` object in a template. In the future, support may be added for adding as many attributes as you want, making each key value pair available in the post template.
 
 
 #### `author`
