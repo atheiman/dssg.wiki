@@ -34,9 +34,9 @@ Some notes:
 
 - In this example, each category has one `index.html` category page. Remember that category pages are optional.
 
-- Any file not contained inside `templates/` or `categories/` is not parsed. So `private.txt` will not be copied to the output directory.
+- Any file not contained inside `templates/` or `categories/` is not parsed. So `private.txt` and `config.py` will not be copied to the output directory.
 
-- `config.py` is used to set configuration options for the static site.
+- `config.py` is used to set configuration options for the static site. It will not be copied to the output directory.
 
 - `base.html` could be extended by any template in the entire project.
 
