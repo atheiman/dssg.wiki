@@ -10,16 +10,25 @@ example-blog/templates/
                         technology/
                                    category-config.json
                                    index.html
+                                   post.html
                                    posts/
                                          google-nexus-6-and-9.md
                                          nvidia-shield.md
                         webdev/
                                category-config.json
                                index.html
+                               post.html
                                posts/
                                      django-intro.md
                                      bootstrap-intro.md
 ```
 
-In this example, each category has one `index.html` category page. Remember that category pages are optional.
-It is also possible to create a category directory without a `posts/` directory if you only wanted to create category pages in a category.
+Some notes:
+
+- In this example, each category has one `index.html` category page. Remember that category pages are optional.
+
+- `category-config.json` files are used to set category specific configurations.
+
+- `post.html` is used for rendering posts in its category.
+
+- It is also possible to create a category directory without a `posts/` directory if you only wanted to create category pages in a category. In this case, there would be no reason to include a `post.html` for rendering posts.
