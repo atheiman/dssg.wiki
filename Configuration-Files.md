@@ -14,11 +14,9 @@ dssg my-source-dir --config=config.py
 ```
 
 
-
 #### `URL_PREFIX`
 Default: ''  
 String to prepend to all generated urls. No trailing slash.
-
 
 
 #### `OUTPUT_DIR`
@@ -26,11 +24,9 @@ Default: `'output'`
 Relative path to the output directory. The directory should not exists.
 
 
-
 #### `CATEGORIES_DIR`
 Default: `'categories'`  
 Name of directory containing categories.
-
 
 
 #### `CATEGORY_CONFIG_FILE`
@@ -38,11 +34,9 @@ Default: `'category-config.json'`
 Name of category configuration JSON file.
 
 
-
 #### `POST_TEMPLATE_NAME`
 Default: `'post.html'`  
 Name of template located at `categories/my-category/post.html` to be used for rendering posts in the category.
-
 
 
 #### `POSTS_DIR`
@@ -50,11 +44,9 @@ Default: `'posts'`
 Name of directory containing posts.
 
 
-
 #### `TEMPLATES_DIR`
 Default: `'templates'`  
 Name of directory containing INCLUDES_DIR and PAGES_DIR.
-
 
 
 #### `INCLUDES_DIR`
@@ -62,7 +54,11 @@ Default: `'includes'`
 Name of directory containing templates to be included or extended by pages or posts.
 
 
-
 #### `PAGES_DIR`
 Default: `'pages'`  
 Name of directory containing templates to be rendered as pages in the root of the output directory.
+
+
+#### `AUTHOR_DEFAULT`
+Default: `''`  
+String to be used as post objects' `author` attribute if not specified in a post markdown source file's metadata.
