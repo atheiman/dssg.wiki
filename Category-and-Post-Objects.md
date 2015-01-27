@@ -1,4 +1,4 @@
-`Category` and `Post` are [Django Models](https://docs.djangoproject.com/en/1.7/topics/db/models/). When a site source directory is parsed, `Category` objects are created for each category directory. `Post` objects are created from the post markdown source files found in each category's `posts/` directory. This should not matter to the user very much, except that templates are rendered with `Category` and `Post` objects, each of which have various attributes. Each of these attributes can be rendered in a template
+`Category` and `Post` are [Django models](https://docs.djangoproject.com/en/1.7/topics/db/models/). When a site source directory is parsed, `Category` objects are created for each category directory. `Post` objects are created from the post markdown source files found in each category's `posts/` directory. This should not matter to the user very much, except that templates are rendered with `Category` and `Post` objects, each of which have various attributes. Each of these attributes can be rendered in a template
 
 
 ## `Category` Attributes
