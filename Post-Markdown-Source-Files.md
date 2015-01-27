@@ -21,7 +21,7 @@ Vis vulputate definiebas ne, vix ne dictas qualisque adipiscing. Et maiorum mnes
 tamquam sententiae ne. Falli temporibus eum id, vocent efficiendi philosophia eu eos. 
 ```
 
-Below are all the attributes that can be set in a post's markdown metadata. Each of these attributes is available when rendering a `Post` object in a template. In the future, support may be added for adding as many attributes as you want, with each key value pair being saved as an attribute in the db.
+Below are all the attributes that can be set in a post's markdown metadata. Each of these attributes is available when rendering a `Post` object in a template. In the future, support may be added for adding as many attributes as you want, with each key value pair being available in a post template.
 
 
 #### `author`
