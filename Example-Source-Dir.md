@@ -14,6 +14,7 @@ example-blog/
                                    category-config.json
                                    index.html
                                    post.html
+                                   post.json
                                    posts/
                                          google-nexus-6-and-9.md
                                          nvidia-shield.md
@@ -38,6 +39,6 @@ Some notes:
 
 - `category-config.json` files are used to set category specific configurations.
 
-- `post.html` is used for rendering posts in its category.
+- `post.html` and `post.json` are used for rendering posts in the technology category. The Nvidia Shield post would be available at `technology/nvidia-shield.html` and `technology/nvidia-shield.json`.
 
 - It is also possible to create a category directory without a `posts/` directory if you only wanted to create category pages in a category. In this case, there would be no reason to include a `post.html` for rendering posts.
