@@ -1,6 +1,6 @@
 # Configuration Files
 
-`dssg my-source-dir --config=config.py` will generate a static site from `my-source-dir/` with various configuration options set in `config.py`. To override a setting, just assign the variable in your config file. The config file must follow proper python syntax. Below is each possible config variable to be set in a config file, its default, and a brief explanation.
+`dssg my-source-dir --config=config.py` will generate a static site from `my-source-dir/` with various configuration options set in `config.py`. To override a setting, just assign the variable in your config file. The config file must follow proper python syntax. Below is each possible config variable to be set in a config file, its default, and a brief explanation.  
 Overriding a configuration is not complex. For example, if you wanted to override `CATEGORIES_DIR` to `cats` so that you could place your categories in `cats/`, create a file named `config.py` with the following contents:
 
 ```python
@@ -36,6 +36,12 @@ Name of directory containing categories.
 #### `CATEGORY_CONFIG_FILE`
 Default: `'category-config.json'`  
 Name of category configuration JSON file.
+
+
+
+#### `POST_TEMPLATE_NAME`
+Default: `'post.html'`  
+Name of template located at `categories/my-category/post.html` to be used for rendering posts in the category.
 
 
 
