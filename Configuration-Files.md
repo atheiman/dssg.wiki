@@ -62,7 +62,7 @@ Name of directory containing templates to be rendered as pages in the root of th
 
 
 #### `AUTHOR_DEFAULT`
-Default: `''`  
+Default: `'Anonymous'`  
 String to be used as post objects' `author` attribute if not specified in a post markdown source file's metadata.
 
 
