@@ -27,6 +27,8 @@ Some notes:
 
 - In this example, each category has one `index.html` category page. Remember that category pages are optional.
 
+- `base.html` could be extended by any template in the entire project
+
 - `category-config.json` files are used to set category specific configurations.
 
 - `post.html` is used for rendering posts in its category.
