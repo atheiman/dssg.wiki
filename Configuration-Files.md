@@ -12,8 +12,14 @@ String to prepend to all generated urls. No trailing slash.
 
 
 #### `GLOBAL_CONTEXT_VARS`
-Default: `{}`
+Default: `{}`  
 Dictionary object used to store additional template context variables. For example, if you wanted to include your site name on a template, you could set this to `{'site_name': 'My Site'}`. Then access the variable in any template with `{{ GLOBAL_CONTEXT_VARS.site_name }}`.
+
+
+#### `DEFAULT_FILE_EXTENSION`
+Default: `'.html'`  
+When multiple post templates exist in a directory, this file extension is used for the `Post` objects' `url` property. So if a post is rendered with `post.html` and `post.json`, the `url` property will be set to `some-category/some-post.html`.
+
 
 #### `OUTPUT_DIR`
 Default: `'output'`  
