@@ -1,7 +1,9 @@
 An example blog source directory with two categories would look like so:
 
 ```
-example-blog/templates/
+example-blog/
+             config.py
+             templates/
                        pages/
                              index.html
                        includes/
@@ -27,7 +29,9 @@ Some notes:
 
 - In this example, each category has one `index.html` category page. Remember that category pages are optional.
 
-- `base.html` could be extended by any template in the entire project
+- `config.py` is used to set configuration options for the static site.
+
+- `base.html` could be extended by any template in the entire project.
 
 - `category-config.json` files are used to set category specific configurations.
 
