@@ -2,7 +2,7 @@ An example site source directory with two categories would look like so:
 
 ```
 example-site/
-             private-info.txt
+             private.txt
              config.py
              templates/
                        pages/
@@ -34,7 +34,7 @@ Some notes:
 
 - In this example, each category has one `index.html` category page. Remember that category pages are optional.
 
-- Any file not contained inside `templates/` or `categories/` is not parsed. So `private-info.txt` will not be copied to the output directory.
+- Any file not contained inside `templates/` or `categories/` is not parsed. So `private.txt` will not be copied to the output directory.
 
 - `config.py` is used to set configuration options for the static site.
 
