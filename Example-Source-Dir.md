@@ -22,4 +22,4 @@ example-blog/templates/
 ```
 
 In this example, each category has one `index.html` category page. Remember that category pages are optional.
-It is also possible to create a category directory with out a `posts/` directory if you only wanted to create category pages in a category.
+It is also possible to create a category directory without a `posts/` directory if you only wanted to create category pages in a category.
