@@ -4,7 +4,7 @@
 ## `Category` Attributes
 
 #### `verbose_name`
-Human readable name. Set in category configuration file.
+Human readable name. If not set in category configuration file, this is set to the empty string, `''`.
 
 #### `dir_name`
 Name of the source category directory name.
@@ -13,10 +13,10 @@ Name of the source category directory name.
 [Slugified](https://docs.djangoproject.com/en/1.7/ref/utils/#django.utils.text.slugify) name of the source category directory. Used in generating URLs.
 
 #### `description`
-Longer description of the category. Set in category configuration file.
+Longer description of the category. If not set in category configuration file, this is set to the empty string, `''`.
 
 #### `url`
-The URL prefix configuration item joined to `self.slug`
+The `URL_PREFIX` configuration item joined to `self.slug`
 
 
 ## `Post` Attributes
