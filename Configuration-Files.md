@@ -3,6 +3,9 @@ Your project source directory should contain a configuration file, `config.py` a
 > **Note**  
 > In the future it may be possible to name your configuration file something other than `config.py` and specify it with the command `dssg my-source-dir --config-file=custom-config.py`. But for now, just name it `config.py`.
 
+> **Note**
+> In the future it may be possible to assign other variables here which would become available in all templates.
+
 
 #### `URL_PREFIX`
 Default: ''  
