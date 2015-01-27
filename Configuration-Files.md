@@ -26,9 +26,9 @@ Default: `'category-config.json'`
 Name of category configuration JSON file.
 
 
-#### `POST_TEMPLATE_NAME`
-Default: `'post.html'`  
-Name of template located at `categories/my-category/post.html` to be used for rendering posts in the category.
+#### `POST_TEMPLATES_MATCH`
+Default: `'post.*'`  
+String to match post templates against. Every post in a category's `posts/` directory is rendered with every template in the category that matches this string (this is performed by [fnmatch](https://docs.python.org/2/library/fnmatch.html)). This allows posts to potentially be rendered as html and JSON, so a post would be available at `my-category/my-post.html` and `my-category/my-post.json`.
 
 
 #### `POSTS_DIR`
