@@ -66,6 +66,10 @@ Default: `''`
 String to be used as post objects' `author` attribute if not specified in a post markdown source file's metadata.
 
 
+#### `PUBLISHED_DEFAULT`
+Default: `True`
+Boolean value to be used as post objects' `published` attribute if not specified in a post markdown source file's metadata.
+
 #### `DATE_FORMAT`
 Default: `'%b %d %Y'`  
 String used to convert post markdown source metadata `date` values into python date objects. This default handles date strings similar to `Jun 26 2015`. To override, review [Python's `datetime` `strftime()` and `strptime()` guide](https://docs.python.org/2/library/datetime.html#strftime-and-strptime-behavior).
