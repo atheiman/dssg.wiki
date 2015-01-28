@@ -66,6 +66,11 @@ Default: `'pages'`
 Name of directory containing templates to be rendered as pages in the root of the output directory.
 
 
+#### `STATIC_DIR`
+Default: `'static'`  
+Name of directory containing static files. This directory is copied into the root of the output directory.
+
+
 #### `AUTHOR_DEFAULT`
 Default: `'Anonymous'`  
 String to be used as post objects' `author` attribute if not specified in a post markdown source file's metadata.
