@@ -1,0 +1,13 @@
+In addition, the `dssg` script is dropped in the appropriate `bin/` directory, likely in a virtualenv.
+```
+dssg/
+     __init.py__
+     models.py
+     generate.py     # script that wraps and steps through the dssg generation process
+     defaults.py     # default configuration values
+     settings.py     # settings for dssg django project
+     parsers.py      # tools for parsing category directories and post markdown source files
+     writers.py      # tools for writing pages, category pages, and posts to the output directory
+     static_site/    # dssg django app
+                 models.py    # Category and Post model definitions
+```
