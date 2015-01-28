@@ -22,6 +22,7 @@ URLs to category pages and posts can be generated in templates using Django's `{
 -   Look up page and category page urls with the `page` view, which accepts one required and one optional argument:
     1.  `template` (required): the name of the template as a string.
     1.  `category` (optional): the name of the category directory or the category slug as a string. Defaults to `None`, for pages outside of categories.
+
     A few examples:
     -   `{% url 'page' 'index.html' %}` will return the URL of `source-dir/index.html`
     -   `{% url 'page' template='about.html' %}` will return the URL of `source-dir/about.html`
@@ -31,6 +32,7 @@ URLs to category pages and posts can be generated in templates using Django's `{
 -   Look up post urls with the `post` view, which accepts two required arguments:
     1.  `category` (required): the name of the category directory or the category slug as a string.
     1.  `post` (required): a string to identify the post. This could be the name of the post markdown source file, the post title, or the post slug.
+
     A few examples:
     -   `{% url 'post' 'tech' 'google-nexus-6' %}` will return the URL of the `Post` instance created from `source-dir/technology/google-nexus-6.md` (provided that the `technology` category slug is `'tech'`)
     -   `{% url 'post' category='technology' post='Nvidia Shield' %}` will return the URL of `source-dir/technology/nvidia-shield.md` (provided that the `nvidia-shield.md` post markdown source title attribute is `Nvidia Shield`)
