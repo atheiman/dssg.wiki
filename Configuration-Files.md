@@ -77,12 +77,32 @@ String to be used as post objects' `author` attribute if not specified in a post
 
 
 #### `PUBLISHED_DEFAULT`
-Default: `True`
+Default: `True`  
 Boolean value to be used as post objects' `published` attribute if not specified in a post markdown source file's metadata.
 
+
+#### `DATE_INPUT_FORMATS`
+Default:
+```
+(
+    '%Y-%m-%d', '%m/%d/%Y', '%m/%d/%y', # '2006-10-25', '10/25/2006', '10/25/06'
+    '%b %d %Y', '%b %d, %Y',            # 'Oct 25 2006', 'Oct 25, 2006'
+    '%d %b %Y', '%d %b, %Y',            # '25 Oct 2006', '25 Oct, 2006'
+    '%B %d %Y', '%B %d, %Y',            # 'October 25 2006', 'October 25, 2006'
+    '%d %B %Y', '%d %B, %Y',            # '25 October 2006', '25 October, 2006'
+)
+```
+Iterable of [`DATE_INPUT_FORMATS`](https://docs.djangoproject.com/en/1.7/ref/settings/#date-input-formats). Used to parse the post markdown source metadata `date` attribute.
+
+
 #### `DATE_FORMAT`
-Default: `'%b %d %Y'`  
-String used to convert post markdown source metadata `date` values into python date objects. This default handles date strings similar to `Jun 26 2015`. To override, review [Python's `datetime` `strftime()` and `strptime()` guide](https://docs.python.org/2/library/datetime.html#strftime-and-strptime-behavior).
+Default: `'N j, Y'` (e.g. Feb. 4, 2003)  
+[Equivalent to Django's `DATE_FORMAT`](https://docs.djangoproject.com/en/1.7/ref/settings/#date-format). Used for rendering the `Post.date` attribute in templates.
+
+
+#### `SHORT_DATE_FORMAT`
+Default: `'m/d/Y'` (e.g. 12/31/2003)  
+[Equivalent to Django's `SHORT_DATE_FORMAT`](https://docs.djangoproject.com/en/1.7/ref/settings/#short-date-format). Provides a second formatting that can be used for rendering the `Post.date` attribute in templates.
 
 
 #### `TEMP_DB`
