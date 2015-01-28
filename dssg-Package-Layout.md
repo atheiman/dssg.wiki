@@ -10,4 +10,6 @@ dssg/
      writers.py      # tools for writing pages, category pages, and posts to the output directory
      static_site/    # dssg django app
                  models.py    # Category and Post model definitions
+                 urls.py      # urls for linking to pages, category pages, and posts
+                 views.py     # page and post views 
 ```
