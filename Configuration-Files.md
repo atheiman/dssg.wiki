@@ -83,3 +83,8 @@ Boolean value to be used as post objects' `published` attribute if not specified
 #### `DATE_FORMAT`
 Default: `'%b %d %Y'`  
 String used to convert post markdown source metadata `date` values into python date objects. This default handles date strings similar to `Jun 26 2015`. To override, review [Python's `datetime` `strftime()` and `strptime()` guide](https://docs.python.org/2/library/datetime.html#strftime-and-strptime-behavior).
+
+
+#### `TEMP_DB`
+Default: `'db.sqlite3'`  
+Name of temporary sqlite database used to store `Category` and `Post` instances. This db is created and destroyed during static site generation, so there is not much reason to change it.
