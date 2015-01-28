@@ -26,6 +26,11 @@ Default: `'output'`
 Relative path to the output directory. The directory should not exists.
 
 
+#### `OUTPUT_BACKUP_DIR`
+Default: `'output-backup'`  
+Relative path to output backup directory. If `OUTPUT_DIR` exists and is not empty it is moved to `OUTPUT_BACKUP_DIR` each time a static site is generated.
+
+
 #### `CATEGORIES_DIR`
 Default: `'categories'`  
 Name of directory containing categories.
