@@ -1,7 +1,7 @@
 dssg template rendering uses the [Django Template System](https://docs.djangoproject.com/en/1.7/topics/templates/). Because of this, all Django template tags and filters are available to the user when writing templates.
 
 
-## Rendering pages and posts
+### Templating and Context
 
 Posts are rendered with the post templates that exist in each category directory. Every post in a category is rendered with every file that matches `POST_TEMPLATES_MATCH`, which defaults to `post.*`, in the category source directory (this is performed by [fnmatch](https://docs.python.org/2/library/fnmatch.html)).
 
@@ -15,7 +15,7 @@ Category pages are also rendered with the variable `c` which represents the `Cat
 Additional context variables can be used in rendering with the `GLOBAL_CONTEXT` configuration variable.
 
 
-## URLs
+### URLs
 
 URLs to category pages and posts can be generated in templates using Django's `{% url %}` template tag. This will return the absolute url of a page, category page, or post with the URL Prefix prepended. There are two views that can be looked up using `{% url %}`:
 
