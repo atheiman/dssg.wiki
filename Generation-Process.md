@@ -19,13 +19,17 @@ An overview of the process of a dssg static site generation. If an exception is 
 
 1.  An output directory, `OUTPUT_DIR`, is constructed.
 
-1.  Templates in `PAGES_DIR` are run through the Django Template System and placed in the top level of `OUTPUT_DIR`.
+1.  A Django application for the static site is set up
 
-1.  A directory for each `Category` instance is created in the top level `OUTPUT_DIR`.
+1.  Requests are faked to each possible url (pages, category pages, and posts), and the response html is recorded in a file in the output directory.
 
-1.  Templates in each category source directory (excluding `CATEGORY_CONFIG_FILE`) are run through the Django Template System and placed in their category output directory.
+    -   Templates in `PAGES_DIR` are run through the Django Template System and placed in the top level of `OUTPUT_DIR`.
 
-1.  `Post` instances are rendered with each template matching `POST_TEMPLATES_MATCH` in the category source directory and placed in their category output directory.
+    -   A directory for each `Category` instance is created in the top level `OUTPUT_DIR`.
+
+    -   Templates in each category source directory (excluding `CATEGORY_CONFIG_FILE`) are run through the Django Template System and placed in their category output directory.
+
+    -   `Post` instances are rendered with each template matching `POST_TEMPLATES_MATCH` in the category source directory and placed in their category output directory.
 
 1.  The sqlite database is destroyed.
 
