@@ -1,5 +1,7 @@
 dssg template rendering uses the [Django Template System](https://docs.djangoproject.com/en/1.7/topics/templates/). Because of this, all Django template tags and filters are available to the user when writing templates.
 
+In short, dssg sets up a Django application for your static site, fakes requests to each possible url (pages, category pages, and posts), and records the response html in a file in the output directory.
+
 
 ### Templating and Context
 
