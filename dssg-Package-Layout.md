@@ -3,6 +3,7 @@ The `dssg` script is dropped in the appropriate `bin/` directory, [as described 
 dssg/
      __init.py__
      generate.py     # script that wraps and steps through the dssg generation process
+     checks.py       # checks and setup tasks to be performed before dssg generation process
      defaults.py     # default configuration values
      settings.py     # settings for dssg django project
      parsers.py      # tools for parsing category directories and post markdown source files
