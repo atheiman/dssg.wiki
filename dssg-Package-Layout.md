@@ -12,7 +12,6 @@ dssg/
                  models.py    # Category and Post model definitions
                  urls.py      # urls for linking to pages, category pages, and posts
                  views.py     # page and post views
-bin/
-    dssg    # command line tool to generate static site (simply calls dssg/generate.py)
+bin/dssg    # command line tool to generate static site (simply calls dssg/generate.py)
 example-source-dir/    # example source directory that a static site could be generated from
 ```
