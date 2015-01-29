@@ -4,7 +4,7 @@
 ## `Category` Attributes
 
 #### `verbose_name`
-Human readable name. If not set in category configuration file, this is set to the empty string, `''`.
+Human readable name. If not set in the category configuration file, this is set to the empty string, `''`.
 
 #### `dir_name`
 Name of the source category directory name.
@@ -13,10 +13,14 @@ Name of the source category directory name.
 [Slugified](https://docs.djangoproject.com/en/1.7/ref/utils/#django.utils.text.slugify) name of the source category directory. Used in generating URLs.
 
 #### `description`
-Longer description of the category. If not set in category configuration file, this is set to the empty string, `''`.
+Longer description of the category. If not set in the category configuration file, this is set to the empty string, `''`.
 
 #### `url`
 The `URL_PREFIX` configuration item joined to `self.slug`
+
+#### `extras()`
+Returns a `dict` of extra category attributes set in the category configuration file. For example, if the following line exists in `technology/category-config.json`: `"custom_key":"Custom value"`, then `category.extras()` would return `{u'custom_key': u'Custom value'}` (for the `technology` `Category` instance). This is useful for rendering extra `Category` attributes in a template. In this example, the template code `{{ c.extras.custom_key }}` would render `Custom value`.  
+Behind the scenes, `Category.extras` is a [`property`](https://docs.djangoproject.com/en/1.7/glossary/#term-property) managed by `Category._get_extras()`, which returns a `dict` generated from `Category._extras_json`.
 
 
 ## `Post` Attributes
@@ -51,3 +55,7 @@ String generated from combining:
 - `self.category.slug`
 - `self.slug`
 - the post template file extension, _or_ if there are multiple post templates for the category, then the `DEFAULT_POST_FILE_EXTENSION` configuration variable
+
+#### `extras`
+A python `dict` of extra post attributes set in the post markdown source metadata. For example, if the following line exists in `technology/posts/nvidia-shield.md`: `custom_attr: Custom value`, then `post.extras()` would return `{u'custom_attr': u'Custom value'}` (for the `nvidia-shield` `Post` instance). This is useful for rendering extra `Post` attributes in a template. In this example, the template code `{{ p.extras.custom_attr }}` would render `Custom value`.  
+Behind the scenes, `Post.extras` is a [`property`](https://docs.djangoproject.com/en/1.7/glossary/#term-property) managed by `Post._get_extras()`, which returns a `dict` generated from `Post._extras_json`.
