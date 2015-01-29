@@ -2,7 +2,6 @@ In addition, the `dssg` script is dropped in the appropriate `bin/` directory, [
 ```
 dssg/
      __init.py__
-     models.py
      generate.py     # script that wraps and steps through the dssg generation process
      defaults.py     # default configuration values
      settings.py     # settings for dssg django project
