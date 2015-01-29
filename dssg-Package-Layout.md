@@ -1,4 +1,4 @@
-In addition, the `dssg` script is dropped in the appropriate `bin/` directory, [as described in the Python docs](https://docs.python.org/2/distutils/setupscript.html#installing-scripts).
+In addition, the `dssg` script is dropped in the appropriate `bin/` directory, [as described in the Python `distutil` docs](https://docs.python.org/2/distutils/setupscript.html#installing-scripts).
 ```
 dssg/
      __init.py__
