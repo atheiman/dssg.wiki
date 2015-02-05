@@ -23,5 +23,5 @@ Used in generating URLs for pages and posts in the category. By default, this is
 Should be set to a longer description of the category. Only purpose is to be available to the user when writing templates.
 
 
-## Extra Items
-Extra items are stored in `Category.extras()`. As described in the [python markdown metadata documentation](https://pythonhosted.org/Markdown/extensions/meta_data.html), each value is stored as a list. If the value is only one line, it will be the first element of the list.
+### Extra Items
+Extra items are stored in `Category.extras()`, which returns a dictionary object. Simply define more key value pairs in you category config JSON, and access them in a template with code like `{{ c.my_extra_key }}`.
