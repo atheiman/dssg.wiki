@@ -24,4 +24,4 @@ Should be set to a longer description of the category. Only purpose is to be ava
 
 
 ### Extra Items
-Extra items are stored in `Category.extras()`, which returns a dictionary object. Simply define more key value pairs in you category config JSON, and access them in a template with code like `{{ c.my_extra_key }}`.
+Extra items are stored in `Category.extras()`, which returns a dictionary object. Simply define more key value pairs in you category config JSON, and access them in a template with code like `{{ c.my_extra_key }}`. Note that all keys are converted to lowercase when they are parsed in from the category config JSON.
