@@ -24,3 +24,7 @@ Used in generating URLs for pages and posts in the category. By default, this is
 
 #### `description`
 Should be set to a longer description of the category. Only purpose is to be available to the user when writing templates.
+
+
+
+Extra items are stored in `Category.extras()`. As described in the [python markdown metadata documentation](https://pythonhosted.org/Markdown/extensions/meta_data.html), each value is stored as a list. If the value is only one line, it will be the first element of the list.
