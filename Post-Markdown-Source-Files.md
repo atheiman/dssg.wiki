@@ -9,6 +9,7 @@ author: Austin Heiman
 date: Jan 26 2015
 title: Why the Pro Bowl is Dumb
 slug: why-the-pro-bowl-is-dumb
+published: true
 preview: There are many reasons to support the argument that the Pro Bowl is the worst part of the NFL.
 
 The Pro Bowl. A disgusting display of capitalistic greed put on by NFL executives. Lorem ipsum dolor sit amet,
@@ -37,3 +38,7 @@ File name to be used in URL. By default, this is generated using Django's [slugi
 
 #### `preview`
 A longer description of the post. Only purpose is to be available to the user when writing templates.
+
+
+#### `published`
+Used to store posts that should not be published yet. If posts are not published, they will be ignored in the parsing process, and therefore not be moved to the output directory. The values of this attribute should be `true`, `false`, `yes`, or `no`. A default can be set in a configuration file.
