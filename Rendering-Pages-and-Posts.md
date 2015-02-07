@@ -23,21 +23,21 @@ URLs to category pages and posts can be generated in templates using Django's `{
 
 -   Look up page and category page urls with the `page` view, which accepts one required and one optional argument:
     1.  `template` (required): the name of the template as a string.
-    1.  `category` (optional): the name of the category directory or the category slug as a string. Defaults to `None`, for pages outside of categories.
+    1.  `category_str` (optional): the name of the category directory or the category slug as a string. Defaults to `None`, for pages outside of categories.
 
     A few examples:
     -   `{% url 'page' 'index.html' %}` will return the URL of `source-dir/index.html`
     -   `{% url 'page' template='about.html' %}` will return the URL of `source-dir/about.html`
     -   `{% url 'page' 'index.html' 'technology' %}` will return the URL of `source-dir/technology/index.html`
-    -   `{% url 'page' template='gadgets.html' category='tech' %}` will return the URL of `source-dir/technology/gadgets.html` (provided that the `technology` category slug is `'tech'`)
+    -   `{% url 'page' template='gadgets.html' category_str='tech' %}` will return the URL of `source-dir/technology/gadgets.html` (provided that the `technology` category slug is `'tech'`)
 
 -   Look up post urls with the `post` view, which accepts two required arguments:
-    1.  `category` (required): the name of the category directory or the category slug as a string.
-    1.  `post` (required): a string to identify the post. This could be the name of the post markdown source file, the post title, or the post slug.
+    1.  `category_str` (required): the name of the category directory or the category slug as a string.
+    1.  `post_str` (required): a string to identify the post. This could be the name of the post markdown source file, the post title, or the post slug.
 
     A few examples:
     -   `{% url 'post' 'tech' 'google-nexus-6' %}` will return the URL of the `Post` instance created from `source-dir/technology/google-nexus-6.md` (provided that the `technology` category slug is `'tech'`)
-    -   `{% url 'post' category='technology' post='Nvidia Shield' %}` will return the URL of `source-dir/technology/nvidia-shield.md` (provided that the `nvidia-shield.md` post markdown source title attribute is `Nvidia Shield`)
+    -   `{% url 'post' category_str='technology' post_str='Nvidia Shield' %}` will return the URL of `source-dir/technology/nvidia-shield.md` (provided that the `nvidia-shield.md` post markdown source title attribute is `Nvidia Shield`)
 
 For both of the above URL resolutions, it would be best practice to look up categories by the name of their category source directory and posts by the name of their markdown source file.
 
